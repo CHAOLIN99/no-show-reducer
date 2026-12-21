@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+build/
+coverage/
+playwright-report/
+test-results/
+.vercel/
+.supabase/
+.env*
+!.env.example
+*.pem
+*.tsbuildinfo
+.DS_Store
+npm-debug.log*
+.omc/
+.claude/settings.local.json
